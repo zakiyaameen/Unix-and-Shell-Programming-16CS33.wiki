@@ -18,3 +18,6 @@ Lists all currently pending system password requests.
 
 --query
 Process all currently pending system password requests by querying the user on the calling TTY.
+
+Output:
+As there is no currently pending system password request it is not listing and not processing by querying the user on the calling TTY.
