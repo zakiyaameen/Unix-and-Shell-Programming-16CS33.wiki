@@ -1,6 +1,6 @@
 
 # Name of command:
-### **systemd-tty-ask-password-agent** — List or process pending systemd password requests
+### ### **systemd-tty-ask-password-agent** — List or process pending systemd password requests
 
 # Synopsis:
 systemd-tty-ask-password-agent [OPTIONS...] [VARIABLE=VALUE...]
