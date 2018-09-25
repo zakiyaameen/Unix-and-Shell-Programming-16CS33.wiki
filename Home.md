@@ -20,4 +20,7 @@ Lists all currently pending system password requests.
 Process all currently pending system password requests by querying the user on the calling TTY.
 
 Output:
+https://github.com/zakiyaameen/Unix-and-Shell-Programming-16CS33/blob/master/zakiya.png
+
+Output description:
 As there is no currently pending system password request it is not listing and not processing by querying the user on the calling TTY.
